@@ -1,0 +1,2 @@
+# tidak-ganteng
+350
